@@ -1,5 +1,7 @@
 # AGENTS.md — Switchboard
 
+Landing: land (set 2026-12-14)
+
 Single `@MainActor` lifecycle coordinator. Clients register once and receive **events**,
 **state changes**, and **routes**. Dependency-free Swift package (Foundation + system frameworks
 only). Platforms: iOS 17 / macOS 14 / tvOS 17 / visionOS 1 / watchOS 10. Swift 6.
